@@ -1,196 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="(주)하나테크닉스 - EMI 필터 및 EMP 필터 전문 기업. Hana Technics Corp. supplies EMI and EMP filter solutions for industrial equipment.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="(주)하나테크닉스 - 1992년 설립, EMI FILTER, EMP FILTER 및 FEEDTHROUGH CAPACITOR 개발·제조 전문기업.">
+<meta name="theme-color" content="#18232c">
 <title>(주)하나테크닉스 | Hana Technics Corp.</title>
+<link rel="icon" type="image/webp" href="assets/htc-logo.webp">
 <link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script>
+<script defer src="script.js"></script>
 </head>
 <body>
-<header class="site-header">
-<div class="container header-inner">
-<a href="#hero" class="brand">
-<span class="brand-mark" aria-hidden="true">HT</span>
-<span class="brand-text">
-<span class="brand-ko">(주)하나테크닉스</span>
-<span class="brand-en">Hana Technics Corp.</span>
-</span>
-</a>
-<button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav">
-<span class="nav-toggle-bar"></span>
-<span class="nav-toggle-bar"></span>
-<span class="nav-toggle-bar"></span>
-</button>
-<nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-<ul class="nav-list">
-<li><a href="#hero" class="nav-link"><span class="nav-label-ko">홈</span><span class="nav-label-en">Home</span></a></li>
-<li><a href="#about" class="nav-link"><span class="nav-label-ko">회사소개</span><span class="nav-label-en">About</span></a></li>
-<li><a href="#emi-filter" class="nav-link"><span class="nav-label-ko">EMI 필터</span><span class="nav-label-en">EMI Filter</span></a></li>
-<li><a href="#emp-filter" class="nav-link"><span class="nav-label-ko">EMP 필터</span><span class="nav-label-en">EMP Filter</span></a></li>
-<li><a href="#technology" class="nav-link"><span class="nav-label-ko">기술·품질</span><span class="nav-label-en">Technology &amp; Quality</span></a></li>
-<li><a href="#contact" class="nav-link nav-link-cta"><span class="nav-label-ko">문의하기</span><span class="nav-label-en">Contact</span></a></li>
-</ul>
-</nav>
-</div>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header" id="top">
+ <div class="wrap header-inner">
+  <a class="logo" href="#top" aria-label="하나테크닉스 홈페이지"><span class="logo-crop"><img src="assets/htc-logo.webp" alt="HTC Hana Technics Corp." width="1110" height="638"></span></a>
+  <button class="menu-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  <nav id="mainNav" class="main-nav" aria-label="주 메뉴">
+   <a href="#about" data-t="navAbout">회사소개</a><a href="#products" data-t="navProducts">제품소개</a><a href="#markets" data-t="navMarkets">적용분야</a><a href="#history" data-t="navHistory">회사연혁</a><a href="#contact" data-t="navContact">문의하기</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ko" aria-pressed="true">KR</button><span>|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
 </header>
-<main>
-<section class="hero" id="hero">
-<div class="container">
-<p class="hero-kicker">INDUSTRIAL EMI / EMP FILTER SOLUTIONS</p>
-<h1 class="hero-title">
-<span class="hero-title-ko">장비 전원의 노이즈 대응,<br>하나테크닉스가 함께합니다</span>
-<span class="hero-title-en">Clean Power Solutions for Industry — Hana Technics Corp.</span>
-</h1>
-<p class="hero-desc">
-(주)하나테크닉스는 산업용 장비의 전원 라인에서 발생하는 전도성 노이즈를 완화하고,
-돌발적인 서지성 노이즈에 대응하기 위한 EMI 필터 및 EMP 필터를 공급하는 기업입니다.
-고객의 장비 사양과 적용 기준에 맞추어 적합한 적용 방안을 함께 검토합니다.
-</p>
-<p class="hero-desc hero-desc-en">
-Hana Technics Corp. supplies EMI filters and EMP filters for industrial equipment power lines.
-We review suitable application approaches together with customers based on their equipment
-specifications and applicable standards.
-</p>
-<div class="hero-actions">
-<a href="#emi-filter" class="btn btn-primary">제품 보기 · View Products</a>
-<a href="#contact" class="btn btn-outline">문의하기 · Contact Us</a>
-</div>
-<p class="hero-note">제품의 정확한 성능은 응용 사양 및 시험 기준에 따라 달라질 수 있습니다.<br>
-Exact performance depends on application specifications and test standards.</p>
-</div>
-</section>
-<section class="section" id="about">
-<div class="container">
-<h2 class="section-title"><span class="section-title-ko">회사소개</span><span class="section-title-en">Company Introduction</span></h2>
-<div class="section-body">
-<p>(주)하나테크닉스(Hana Technics Corp.)는 산업용 전장·전원 시스템의 노이즈 문제를 해결하기 위한
-필터 부품을 개발·공급하는 기업입니다. EMI 필터와 EMP 필터를 중심으로 고객 장비의 요구 사양에 맞춘
-적용 상담과 공급을 지향합니다.</p>
-<p class="text-en">Hana Technics Corp. develops and supplies filter components that address noise issues in
-industrial electrical and power systems. Our focus is on EMI and EMP filters, with application
-consulting and supply aligned to each customer's equipment requirements.</p>
-<ul class="info-list">
-<li><strong>기업 개요</strong>: [placeholder — 회사 개요 정보를 입력하세요 / Placeholder: enter company profile details]</li>
-<li><strong>주요 사업 분야</strong>: 산업용 EMI 필터, EMP 필터 공급 / Industrial EMI and EMP filter supply</li>
-<li><strong>활동 지역 및 규모</strong>: [placeholder — 필요한 정보를 입력하세요 / Placeholder]</li>
-</ul>
-</div>
-</div>
-</section>
-<section class="section section-alt" id="emi-filter">
-<div class="container">
-<h2 class="section-title"><span class="section-title-ko">EMI 필터</span><span class="section-title-en">EMI Filter</span></h2>
-<div class="section-body">
-<p>EMI 필터는 전원 라인에서 발생하는 전도성 전자파 노이즈(conducted EMI)를 완화하여,
-장비 내부 회로가 외부로 노이즈를 방사하는 것을 줄이고 외부 노이즈가 장비에 영향을 주는 것을
-완화하는 데 도움이 됩니다. 산업용 인버터, 스위치모드 전원공급장치(SMPS), 계측 장비, 자동화 장비
-등 다양한 전원 라인에 응용될 수 있습니다.</p>
-<p class="text-en">EMI filters help mitigate conducted electromagnetic interference on power lines, supporting
-both reduced emissions from equipment and improved immunity to incoming noise. They can be applied
-across industrial power lines such as inverters, switching-mode power supplies, instrumentation, and
-automation equipment.</p>
-<h3 class="sub-title">일반적인 응용 분야 · Typical Applications</h3>
-<ul class="check-list">
-<li>산업용 인버터 및 모터 드라이브 전원 라인 / Industrial inverter and motor drive power lines</li>
-<li>스위치모드 전원공급장치(SMPS) 입력단 / SMPS input stages</li>
-<li>계측·제어 장비 및 자동화 설비 / Instrumentation, control, and automation equipment</li>
-<li>기타 산업용 전원 라인 / Other industrial power applications</li>
-</ul>
-<p class="disclaimer">※ 위 항목은 일반적인 응용 예시이며, 제품의 정확한 성능과 적합성은 장비의 사양,
-회로 구성 및 적용되는 시험 기준(예: EMC 관련 기준)에 따라 달라질 수 있습니다.<br>
-These are general application examples. Exact performance and suitability depend on equipment
-specifications, circuit configuration, and the applicable test standards (e.g., EMC standards).</p>
-</div>
-</div>
-</section>
-<section class="section" id="emp-filter">
-<div class="container">
-<h2 class="section-title"><span class="section-title-ko">EMP 필터</span><span class="section-title-en">EMP Filter</span></h2>
-<div class="section-body">
-<p>EMP 필터는 전원 라인에 유입될 수 있는 돌발적인 과전압·서지성 노이즈(transient / surge events)에
-대응하여 장비 내부 회로를 보호하는 방향으로 활용될 수 있습니다. 번개에 의한 서지, 스위칭에 의한
-과전압 등 예상치 못한 전원 이상 상황에서 장비의 안정성 확보를 돕습니다.</p>
-<p class="text-en">EMP filters can be used to help protect equipment circuitry against sudden overvoltage and
-surge-type noise entering the power line, supporting equipment stability during unexpected power
-events such as lightning-induced surges or switching transients.</p>
-<h3 class="sub-title">일반적인 응용 분야 · Typical Applications</h3>
-<ul class="check-list">
-<li>서지가 발생할 수 있는 산업용 전원 입력부 / Industrial power inputs where surges may occur</li>
-<li>야외·장외 장비의 전원 보호 / Power protection for outdoor and field equipment</li>
-<li>민감한 계측·통신 장비의 전원단 / Power stages of sensitive measurement and communication equipment</li>
-<li>기타 돌발 과전압 대응이 필요한 전원 라인 / Other power lines requiring transient protection</li>
-</ul>
-<p class="disclaimer">※ 위 항목은 일반적인 응용 예시이며, 제품의 정확한 성능과 적합성은 장비의 사양 및
-적용되는 시험 기준에 따라 달라질 수 있습니다.<br>
-These are general application examples. Exact performance and suitability depend on equipment
-specifications and the applicable test standards.</p>
-</div>
-</div>
-</section>
-<section class="section section-alt" id="technology">
-<div class="container">
-<h2 class="section-title"><span class="section-title-ko">기술 및 품질</span><span class="section-title-en">Technology &amp; Quality</span></h2>
-<div class="section-body">
-<div class="card-grid">
-<div class="card">
-<h3 class="card-title">노이즈 대응 설계 역량<span class="card-title-en">Noise Mitigation Design</span></h3>
-<p>전원 라인 노이즈의 발생과 전파 특성을 고려한 필터 설계 방식을 지향합니다.<br>
-We pursue filter design approaches that consider the generation and propagation characteristics of
-power-line noise.</p>
-</div>
-<div class="card">
-<h3 class="card-title">품질 관리 체계<span class="card-title-en">Quality Management</span></h3>
-<p>[placeholder — 보유 중인 품질 경영 시스템 또는 인증 정보를 입력하세요.
-현재 인증 보유 여부를 단정하지 않습니다. / Placeholder: enter quality management system or certification
-details here. Do not assert certifications until confirmed.]</p>
-</div>
-<div class="card">
-<h3 class="card-title">시험 및 검증<span class="card-title-en">Testing &amp; Validation</span></h3>
-<p>[placeholder — 시험 설비, 시험 결과, 기준 적합성 정보를 입력하세요.
-특정 시험 결과를 단정하지 않습니다. / Placeholder: enter test equipment, results, or standards
-compliance details here. Do not assert specific test results until confirmed.]</p>
-</div>
-</div>
-<p class="disclaimer">※ 본 페이지의 기술·품질 관련 내용은 일반 안내이며, 특정 인증·시험 결과·수치를
-확인하기 전까지는 단정적 표현을 사용하지 않습니다. 인증 및 시험 정보는 확인 후 업데이트 예정입니다.<br>
-The technology and quality information on this page is general guidance. Statements about
-certifications, test results, or specific values are intentionally omitted until confirmed.</p>
-</div>
-</div>
-</section>
-<section class="section contact-section" id="contact">
-<div class="container">
-<h2 class="section-title"><span class="section-title-ko">문의하기</span><span class="section-title-en">Contact</span></h2>
-<div class="section-body contact-body">
-<p>제품 적용 상담, 견적, 기술 문의는 아래 연락처로 보내 주세요.<br>
-For application consulting, quotations, and technical inquiries, please reach out via the contact
-details below.</p>
-<ul class="contact-list">
-<li><strong>이메일 / Email</strong>: <a href="mailto:REPLACE_WITH_REAL_EMAIL@example.com">REPLACE_WITH_REAL_EMAIL@example.com</a> <span class="placeholder-tag">placeholder — 실제 이메일로 교체 필요 / replace before launch</span></li>
-<li><strong>전화 / Phone</strong>: [placeholder — 실제 전화번호 입력 필요 / enter real phone number before launch]</li>
-<li><strong>주소 / Address</strong>: [placeholder — 실제 주소 입력 필요 / enter real address before launch]</li>
-<li><strong>영업시간 / Hours</strong>: [placeholder / optional]</li>
-</ul>
-<a class="btn btn-primary btn-contact" href="mailto:REPLACE_WITH_REAL_EMAIL@example.com?subject=[Hana%20Technics]%20Website%20Inquiry">
-이메일로 문의하기 · Email Us (placeholder address)
-</a>
-<p class="placeholder-note">※ 위에 표시된 이메일 주소는 플레이스홀더(가상 값)입니다.
-공개 전 실제 연락처로 교체해 주세요.<br>
-The email address shown above is a clearly marked placeholder and must be replaced with the real
-contact address before public launch.</p>
-</div>
-</div>
-</section>
+<main id="main">
+ <section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+   <div class="hero-copy">
+    <p class="hero-eyebrow">HANA TECHNICS CORP. <span></span> SINCE 1992</p>
+    <h1 id="hero-title" data-t="heroTitle">전자파 노이즈를 줄이는<br> 산업용 필터 전문기업</h1>
+    <p class="hero-slogan" data-t="slogan">Noise Busters, your reliable EMC partner</p>
+    <p class="hero-desc" data-t="heroDesc">EMI 및 EMP 필터의 개발·제조 전문기업, 하나테크닉스입니다.</p>
+    <div class="hero-actions"><a class="btn primary" href="#products" data-t="viewProducts">제품 보기</a><a class="btn outline" href="#contact" data-t="contactUs">기술 문의</a></div>
+   </div>
+   <div class="hero-visual" aria-label="EMC 시험 환경 참고 이미지">
+    <div class="hero-visual-head"><span>EMC TEST ENVIRONMENT</span><span class="line"></span><span>HTC</span></div>
+    <img src="assets/history-2019.webp" alt="전자파 적합성 시험을 위한 차폐실 참고 이미지" width="1000" height="563" fetchpriority="high">
+    <div class="hero-visual-foot"><span>Electromagnetic compatibility test environment</span></div>
+   </div>
+  </div>
+ </section>
+ <section class="section about" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+   <div><p class="section-kicker">ABOUT US</p><h2 id="about-title" data-t="aboutTitle">신뢰할 수 있는 EMC 파트너</h2><div class="red-rule"></div></div>
+   <div><p class="lead" data-t="intro"> (주)하나테크닉스는 1992년부터 EMI 및 EMP 필터를 개발·제조해 온 전자파 차폐 및 노이즈 저감 솔루션 전문 기업입니다.</p><div class="about-facts"><div><strong>1992</strong><span data-t="founding">설립연도</span></div><div><strong>2025.05</strong><span data-t="incorporation">법인 전환</span></div><div><strong>EMC</strong><span data-t="speciality">전자파 노이즈 저감</span></div></div></div>
+  </div>
+ </section>
+ <section class="section products" id="products" aria-labelledby="products-title">
+  <div class="wrap"><div class="section-head"><div><p class="section-kicker">PRODUCTS</p><h2 id="products-title" data-t="productsTitle">하나테크닉스 제품</h2></div><p data-t="productsDesc">고객의 사용 환경에 적합한 필터를 제안합니다.</p></div>
+   <div class="product-grid" id="productGrid"></div>
+   <div class="featured" id="featuredProduct"></div>
+  </div>
+ </section>
+ <section class="section markets" id="markets" aria-labelledby="markets-title">
+  <div class="wrap"><div class="section-head"><div><p class="section-kicker">APPLICATIONS</p><h2 id="markets-title" data-t="marketsTitle">적용 분야</h2></div><p data-t="marketsDesc">다양한 산업 분야의 EMC 요구사항을 지원합니다.</p></div><div class="market-grid" id="marketGrid"></div></div>
+ </section>
+ <section class="section history" id="history" aria-labelledby="history-title">
+  <div class="wrap history-layout"><div class="history-intro"><p class="section-kicker">HISTORY</p><h2 id="history-title" data-t="historyTitle">기술 개발의 역사</h2><p data-t="historyDesc">1992년부터 이어온 전자파 필터 개발의 발자취입니다.</p><strong class="history-year">1992<span>→</span></strong></div><ol class="timeline" id="timeline"></ol></div>
+ </section>
+ <section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid"><div><p class="section-kicker">CONTACT</p><h2 id="contact-title" data-t="contactTitle">제품 및 기술 문의</h2><p data-t="contactDesc">제품 선정 및 적용 환경에 대해 문의해 주세요.</p><a class="btn primary" id="emailButton" href="mailto:eslee@emifilter.kr" data-t="emailUs">이메일 문의하기</a></div>
+  <dl class="contact-info"><div><dt data-t="companyLabel">회사명</dt><dd data-t="companyName">(주)하나테크닉스</dd></div><div><dt data-t="addressLabel">주소</dt><dd data-t="address">경기도 김포시 양촌읍 황금로 117 메카존 839호</dd></div><div><dt>Email</dt><dd><a id="emailLink" href="mailto:eslee@emifilter.kr">eslee@emifilter.kr</a></dd></div></dl></div>
+ </section>
 </main>
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>&copy; 2026 (주)하나테크닉스 Hana Technics Corp. All rights reserved.</p>
-<p class="footer-note">본 사이트의 제품 성능 관련 내용은 일반적인 안내이며, 정확한 성능은 응용 사양 및
-시험 기준에 따라 달라질 수 있습니다.<br>Product performance information on this site is general guidance; exact performance depends on
-application specifications and test standards.</p>
-</div>
-</footer>
-<script src="script.js"></script>
+<footer class="footer"><div class="wrap footer-inner"><div><strong data-t="companyName">(주)하나테크닉스</strong><span>Hana Technics Corp.</span></div><small>© <span id="year">2026</span> Hana Technics Corp. All rights reserved.</small><a href="#top" data-t="toTop">상단으로 ↑</a></div></footer>
+<noscript><p class="no-js">제품과 연혁을 보려면 JavaScript를 활성화해 주세요. 이메일: eslee@emifilter.kr</p></noscript>
 </body>
 </html>
