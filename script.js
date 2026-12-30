@@ -19,7 +19,7 @@
     d.products.forEach(p=>{
       const card=make("article","product-card");
       const frame=make("div","product-image"), im=make("img");
-      im.src=p.image;im.alt=p.alt;im.loading="lazy";im.width=299;im.height=231;frame.append(im);
+      im.src=p.image;im.alt=p.alt;im.loading="eager";im.width=299;im.height=231;frame.append(im);
       const body=make("div","product-body"), tags=make("div","tags");
       p.tags.forEach(t=>tags.append(make("span","tag",t)));
       const a=make("a","text-link",d.inquire+" →");a.href=emailHref(p.name+" inquiry");
@@ -34,7 +34,7 @@
     const mg=document.getElementById("marketGrid");mg.replaceChildren();
     d.markets.forEach((m,i)=>{const n=make("article","market-card");const icon=make("span","market-icon",icons[i]);icon.setAttribute("aria-hidden","true");add(n,icon,make("p","market-en",m.en),make("h3","",m.title),make("p","",m.desc));mg.append(n);});
     const tl=document.getElementById("timeline");tl.replaceChildren();
-    d.history.forEach(h=>{const li=make("li");const body=make("div","timeline-body");body.append(make("span","timeline-text",h.text));if(h.image){const link=make("a","timeline-photo");link.href=h.image;link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",h.year+" "+(lang==="ko"?"연혁 사진 확대":"historical image, open full size"));const im=make("img");im.src=h.image;im.alt=h.year+" "+h.text;im.loading="lazy";link.append(im);body.append(link);}add(li,make("strong","timeline-year",h.year),body);tl.append(li);});
+    d.history.forEach(h=>{const li=make("li");const body=make("div","timeline-body");body.append(make("span","timeline-text",h.text));if(h.image){const link=make("a","timeline-photo");link.href=h.image;link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",h.year+" "+(lang==="ko"?"연혁 사진 확대":"historical image, open full size"));const im=make("img");im.src=h.image;im.alt=h.year+" "+h.text;im.loading="eager";link.append(im);body.append(link);}add(li,make("strong","timeline-year",h.year),body);tl.append(li);});
     document.getElementById("emailLink").textContent=data.email;
     document.getElementById("emailLink").href=emailHref("");
     document.getElementById("emailButton").href=emailHref(lang==="ko"?"하나테크닉스 제품 및 기술 문의":"Hana Technics product inquiry");

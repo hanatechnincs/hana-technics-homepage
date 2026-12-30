@@ -17,7 +17,7 @@ window.HANA_CONTENT = {
     products:[
       {name:"EMI FILTER",subtitle:"전자파 장해 방지 필터",desc:"전원 및 신호 라인의 전도성 노이즈 저감을 위한 필터.",tags:["Power Line","Signal & Data"],image:"assets/emi-filter.jpg",alt:"하나테크닉스 EMI 필터 제품군"},
       {name:"EMP FILTER",subtitle:"전자기 펄스 방호 필터",desc:"전자기 펄스로부터 전기·전자 설비를 보호하기 위한 필터.",tags:["Power Line","Signal & Data"],image:"assets/emp-filter.jpg",alt:"하나테크닉스 EMP 필터 제품군"},
-      {name:"FEEDTHROUGH CAPACITOR",subtitle:"관통형 커패시터",desc:"관통 구조를 통해 전자파 노이즈 저감에 적용되는 부품.",tags:["Feedthrough"],image:"assets/feedthrough-capacitor.jpg",alt:"하나테크닉스 관통형 커패시터 제품군"}
+      {name:"FEEDTHROUGH CAPACITOR",subtitle:"관통형 커패시터",desc:"관통 구조를 통해 전자파 노이즈 저감에 적용되는 부품.",tags:["Feedthrough"],image:"assets/history-2015.webp",alt:"하나테크닉스 관통형 커패시터 제품군"}
     ],
     markets:[
       {title:"의료기기",en:"MEDICAL",desc:"MRI 및 의료장비의 EMI 저감"},
@@ -118,7 +118,7 @@ window.HANA_CONTENT = {
     products:[
       {name:"EMI FILTER",subtitle:"Electromagnetic interference filter",desc:"Filters for reducing conducted noise on power and signal lines.",tags:["Power Line","Signal & Data"],image:"assets/emi-filter.jpg",alt:"Hana Technics EMI filters"},
       {name:"EMP FILTER",subtitle:"Electromagnetic pulse protection filter",desc:"Filters designed for protecting electrical and electronic equipment against electromagnetic pulses.",tags:["Power Line","Signal & Data"],image:"assets/emp-filter.jpg",alt:"Hana Technics EMP filters"},
-      {name:"FEEDTHROUGH CAPACITOR",subtitle:"Feedthrough capacitor",desc:"Components used to reduce electromagnetic noise in feedthrough applications.",tags:["Feedthrough"],image:"assets/feedthrough-capacitor.jpg",alt:"Hana Technics feedthrough capacitors"}
+      {name:"FEEDTHROUGH CAPACITOR",subtitle:"Feedthrough capacitor",desc:"Components used to reduce electromagnetic noise in feedthrough applications.",tags:["Feedthrough"],image:"assets/history-2015.webp",alt:"Hana Technics feedthrough capacitors"}
     ],
     markets:[
       {title:"Medical equipment",en:"MEDICAL",desc:"EMI mitigation for MRI and medical equipment"},
